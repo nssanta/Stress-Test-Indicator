@@ -7,6 +7,7 @@
 
 > **"A Backtester tells you 'What would have happened'. This Scanner tells you 'What is likely to happen'."**
 
+
 ---
 
 ## 📜 The Manifesto: Why This Tool Exists
