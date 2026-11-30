@@ -75,7 +75,7 @@ pip install -r requirements.txt
 ```
 
 ### 2. Запуск Сканера
-Убедитесь, что `BTCUSDT_1m.csv` лежит в корне.
+Положите файл `BTCUSDT_1m.csv` в корень репозитория (CSV-датасеты исключены из git). Ожидаемый формат: минутные свечи Binance с разделителем `;` и колонками `Open time;Open;High;Low;Close;Volume;Close time;Quote asset volume;Number of trades;Taker buy base asset volume;Taker buy quote asset volume;Ignore`.
 ```bash
 python stress_pipeline.py
 ```

@@ -76,7 +76,7 @@ pip install -r requirements.txt
 ```
 
 ### 2. Run the Scanner
-Ensure `BTCUSDT_1m.csv` is in the root folder.
+Place your `BTCUSDT_1m.csv` file in the root folder (not tracked in git). Expected format: semicolon-delimited (`;`) Binance 1m klines CSV with columns `Open time;Open;High;Low;Close;Volume;Close time;Quote asset volume;Number of trades;Taker buy base asset volume;Taker buy quote asset volume;Ignore`.
 ```bash
 python stress_pipeline.py
 ```
